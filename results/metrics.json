@@ -1,0 +1,38 @@
+{
+    "dataset_size": 5169,
+    "train_size": 4135,
+    "test_size": 1034,
+    "best_model": "Logistic Regression",
+    "cross_validation": {
+        "Naive Bayes": {
+            "accuracy": 0.9600967351874242,
+            "precision": 1.0,
+            "recall": 0.6839194139194139,
+            "f1": 0.8120691061207068,
+            "f1_std": 0.016400968750311176
+        },
+        "Logistic Regression": {
+            "accuracy": 0.9823458282950422,
+            "precision": 0.9170026007767207,
+            "recall": 0.9462820512820513,
+            "f1": 0.9311700742259253,
+            "f1_std": 0.008713453499469503
+        }
+    },
+    "test_metrics": {
+        "accuracy": 0.9758220502901354,
+        "precision": 0.8955223880597015,
+        "recall": 0.916030534351145,
+        "f1": 0.9056603773584906
+    },
+    "confusion_matrix": [
+        [
+            889,
+            14
+        ],
+        [
+            11,
+            120
+        ]
+    ]
+}
